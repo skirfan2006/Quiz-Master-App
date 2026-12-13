@@ -1,0 +1,18 @@
+name: quiz_app
+description: Quiz Master - categories, fresh quizzes, custom questions, and result charts.
+publish_to: 'none'
+version: 3.0.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/quiz_home_background.png
